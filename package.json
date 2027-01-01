@@ -1,0 +1,49 @@
+{
+  "name": "erpnext-mcp-server",
+  "version": "0.1.0",
+  "description": "Read-only-by-default MCP server for Frappe/ERPNext: health, diagnosis, logs, orders, catalog, backups, alerts, restarts and guarded SQL.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "erpnext-mcp-server": "src/index.js"
+  },
+  "files": [
+    "src",
+    "bridge",
+    "examples",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "erpnext",
+    "frappe",
+    "ai",
+    "operations",
+    "diagnostics"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "author": "Ahmed Hafez",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ihafooza/erpnext-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ihafooza/erpnext-mcp-server/issues"
+  },
+  "homepage": "https://github.com/ihafooza/erpnext-mcp-server#readme"
+}
