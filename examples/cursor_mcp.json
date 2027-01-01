@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "erpnext": {
+      "command": "node",
+      "args": ["/absolute/path/to/erpnext-mcp-server/src/index.js"],
+      "env": {
+        "ERP_MCP_URL": "https://erp.example.com",
+        "ERP_MCP_SITE": "erp.example.com",
+        "ERP_MCP_API_KEY": "your_api_key",
+        "ERP_MCP_API_SECRET": "your_api_secret",
+        "ERP_MCP_ALLOW_MUTATIONS": "0"
+      }
+    }
+  }
+}
