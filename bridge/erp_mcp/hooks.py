@@ -1,0 +1,6 @@
+app_name = "erp_mcp"
+app_title = "ERP MCP Bridge"
+app_publisher = "Ahmed Hafez"
+app_description = "Host-level endpoints for erpnext-mcp-server: process status, log tails, backup age, restarts and guarded read-only SQL."
+app_version = "0.1.0"
+app_license = "mit"
